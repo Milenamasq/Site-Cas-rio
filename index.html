@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Post · Milena & João</title>
+    <meta name="description" content="Edição especial: Milena & João se casam em 10 de abril de 2027.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Pinyon+Script&family=Playfair+Display:ital,wght@0,400;0,600;0,900;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ FAIXA SUPERIOR ============ -->
+<div class="topbar">
+    <span>Ano I · Nº 001</span>
+    <span>Sábado, 10 de abril de 2027</span>
+    <span>Preço: muito amor</span>
+</div>
+
+<!-- ============ CABEÇALHO (MASTHEAD) ============ -->
+<header class="masthead" id="inicio">
+    <div class="rule-double"></div>
+    <div class="masthead-row">
+        <span class="tag">Edição Especial</span>
+        <div class="title-wrap">
+            <img src="logo.png" alt="Emblema MJ" class="emblem" onerror="this.style.display='none'">
+            <h1 class="paper-title">Wedding Post</h1>
+        </div>
+        <span class="tag">Edição Especial</span>
+    </div>
+    <div class="rule-thick"></div>
+
+    <nav class="nav" aria-label="Seções do jornal">
+        <a href="#capa">Capa</a>
+        <a href="#reportagem">Nossa História</a>
+        <a href="#noticias">Notícias</a>
+        <a href="#servico">Serviço</a>
+        <a href="#programacao">Programação</a>
+        <a href="#humor">Humor</a>
+        <a href="#classificados">Classificados</a>
+        <a href="#leitor">Confirmação</a>
+    </nav>
+</header>
+
+<main>
+
+    <!-- ============ CAPA / MANCHETE ============ -->
+    <section class="front" id="capa">
+        <p class="kicker">Exclusivo · Notícia de última hora</p>
+        <h2 class="headline">
+            <span class="script">Milena &amp; João</span>
+            <span class="big">VÃO SE CASAR</span>
+        </h2>
+        <p class="deck">Cerimônia na Paróquia São Pedro e festa no Porto Rico Aqua Park marcam a união do casal no dia 10 de abril de 2027.</p>
+
+        <div class="front-grid">
+            <aside class="col side">
+                <h3 class="col-title">Em destaque</h3>
+                <p><span class="dropcap">O</span> casal convida familiares e amigos para testemunhar o grande "sim". Nesta edição especial você encontra tudo o que precisa saber: onde, quando e como chegar.</p>
+                <p class="small">Siga a leitura: <a href="#reportagem">Nossa História</a> · <a href="#servico">Serviço</a> · <a href="#humor">Humor</a></p>
+            </aside>
+
+            <figure class="col photo">
+                <img src="WhatsApp Image 2026-12-08 at 20.35.42.jpeg" alt="Foto do casal" onerror="this.parentElement.classList.add('empty')">
+                <div class="photo-placeholder">Foto do casal</div>
+                <figcaption>Os noivos, em registro exclusivo para esta edição.</figcaption>
+            </figure>
+
+            <aside class="col side countdown-box">
+                <h3 class="col-title">Edição final em</h3>
+                <div class="countdown" id="countdown">
+                    <div><b id="cd-dias">--</b><small>dias</small></div>
+                    <div><b id="cd-horas">--</b><small>horas</small></div>
+                    <div><b id="cd-min">--</b><small>min</small></div>
+                    <div><b id="cd-seg">--</b><small>seg</small></div>
+                </div>
+                <p class="small center">Até a hora do "sim".</p>
+            </aside>
+        </div>
+    </section>
+
+
+    <!-- ============ REPORTAGEM ============ -->
+    <section class="story" id="reportagem">
+        <div class="section-head">
+            <span class="section-label">Reportagem especial</span>
+            <h2>A Nossa História</h2>
+        </div>
+
+        <div class="story-cols">
+            <p><span class="dropcap">O</span> nosso maior sonho sempre foi construir uma vida juntos, e agora chegou o momento de celebrar o amor que nos une.</p>
+            <p>Cada capítulo da nossa história trouxe-nos até aqui, e estamos muito felizes por partilhar esta nova etapa com as pessoas que amamos.</p>
+            <!-- Quando quiser, acrescente mais parágrafos: como se conheceram, o pedido, etc. -->
+        </div>
+
+        <blockquote class="pullquote">
+            <span class="verse">Coríntios 13:4-7: "O amor é paciente, o amor é bondoso. Não inveja, não se vangloria, não se orgulha. Não maltrata, não procura os próprios interesses, não se ira, não guarda rancor. O amor não se alegra com a injustiça, mas se alegra com a verdade. Tudo sofre, tudo crê, tudo espera, tudo suporta."</span>
+            <cite>— Milena &amp; João</cite>
+        </blockquote>
+    </section>
+
+    <!-- ============ NOTÍCIAS / ARQUIVO DO CASAL ============ -->
+    <section class="noticias" id="noticias">
+        <div class="section-head">
+            <span class="section-label">Arquivo do casal</span>
+            <h2>Notícias</h2>
+        </div>
+
+        <!-- DICA: troque os textos entre [colchetes] pelos fatos reais de vocês.
+             Para adicionar uma notícia, copie um bloco <article class="news"> inteiro. -->
+
+        <article class="news news-main">
+            <p class="news-date">Novembro de 2018 · Loanda</p>
+            <h3>Jovens ficam juntos e, desde então, não se largam mais</h3>
+            <p class="news-lead">Segundo testemunhas, tudo começou na Expo Loanda. Uma festa que mudou o rumo de duas vidas.</p>
+            <div class="news-body">
+                <p>Em Novembro de 2018, Milena resolveu dar uma chance à João. Ele, com seu topete alisado; ela, receosa mas sabendo que ele era o homem da sua vida. Nenhum dos dois imaginava o que viria pela frente.</p>
+                <p>Fontes próximas ao casal afirmam que antes disso, a primeira conversa foi rápida e foi um convite para buscar algumas bebidas no mercado, ela respondeu bem educada e gentil: "Pra que? Vai sozinho!". Desde então, os dois passaram a ser vistos juntos com frequência cada vez maior.</p>
+            </div>
+        </article>
+
+        <div class="news-grid">
+            <article class="news">
+                <p class="news-date">[Mês/Ano]</p>
+                <h3>São 7 anos juntos!</h3>
+                <p>Após SETE anos de relacionamento, o </p>
+            </article>
+
+            <article class="news">
+                <p class="news-date">[Mês/Ano]</p>
+                <h3>Namoro oficializado: "foi natural", dizem os envolvidos</h3>
+                <p>Em [data], o casal assumiu o namoro para família e amigos. [Conte como foi o pedido de namoro ou a reação das pessoas.]</p>
+            </article>
+
+            <article class="news">
+                <p class="news-date">[Mês/Ano]</p>
+                <h3>Pedido de casamento pega a noiva de surpresa</h3>
+                <p>Em [local], diante de [quem estava presente], João fez a pergunta decisiva. A resposta, segundo a imprensa local, foi um "sim" sem hesitação. [Conte um detalhe divertido ou emocionante.]</p>
+            </article>
+        </div>
+
+        
+    </section>
+
+    <!-- ============ SERVIÇO ============ -->
+    <section class="servico" id="servico">
+        <div class="section-head">
+            <span class="section-label">Serviço</span>
+            <h2>Local &amp; Horário</h2>
+        </div>
+
+        <div class="two-cols">
+            <article class="venue">
+                <div class="img-box">
+                    <img src="igreja.jpeg" alt="Paróquia São Pedro" onerror="this.parentElement.classList.add('empty')">
+                    <span class="img-fallback">Foto da igreja</span>
+                </div>
+                <h3>Cerimônia</h3>
+                <p class="venue-name">Paróquia São Pedro</p>
+                <p>São Pedro do Paraná – PR</p>
+                <p class="venue-time">16h30</p>
+                <a class="btn-line" target="_blank" rel="noopener" href="https://maps.app.goo.gl/RuQjsgGM7PJivfAj7">Ver no mapa →</a>
+            </article>
+
+            <article class="venue">
+                <div class="img-box">
+                    <img src="restaurante.jpg" alt="Porto Rico Aqua Park" onerror="this.parentElement.classList.add('empty')">
+                    <span class="img-fallback">Foto do salão</span>
+                </div>
+                <h3>Recepção</h3>
+                <p class="venue-name">Porto Rico Aqua Park</p>
+                <p>Porto Rico – PR</p>
+                <p class="venue-time">19h</p>
+                <a class="btn-line" target="_blank" rel="noopener" href="https://www.google.com/maps?biw=1707&bih=932&sca_esv=c6d2ef2ddbd6bbb3&sxsrf=AKL5yDgGZ9iMaY0sDWAwtQOwA8ZQwmwaWQ:1794779608757&gs_lp=Egxnd3Mtd2l6LXNlcnAiJHBvcnRvIHJpY28gYXF1YSBwYXJrIHNhbGFvIGRlIGZlc3RhczIHECMYsAMYJzIKEAAYRxjWBBiwAzIKEAAYRxjWBBiwAzIKEAAYRxjWBBiwAzIKEAAYRxjWBBiwAzIKEAAYRxjWBBiwAzIKEAAYRxjWBBiwAzIKEAAYRxjWBBiwAzIKEAAYRxjWBBiwAzINEAAYgAQYigUYQxiwAzINEAAYgAQYigUYQxiwAzINEAAYgAQYigUYQxiwAzIOEAAY5AIY1gQYsAPYAQEyDhAAGOQCGNYEGLAD2AEBMg4QABjkAhjWBBiwA9gBATIXEC4Y3AYYuAYY2gYY2AIYyAMYsAPYAQEyFxAuGNwGGLgGGNoGGNgCGMgDGLAD2AEBMhcQLhjcBhi4BhjaBhjYAhjIAxiwA9gBATIXEC4Y3AYYuAYY2gYY2AIYyAMYsAPYAQFI_RJQAFgAcAF4AJABAJgBiwGgAYsBqgEDMC4xuAEByAEAmAIBoAIVmAMAiAYBkAYTugYGCAEQARgJkgcBMaAH5hayBwC4BwDCBwMzLTHIBwmACAE&um=1&ie=UTF-8&fb=1&gl=br&sa=X&geocode=KfEQ85EssY2UMcRXTILLD7ln&daddr=Condom%C3%ADnio+Vale+dos+Sonhos+Av.+Marli+T,+Av.+Marli+Teresa+Reami+Cutolo,+S/N,+Porto+Rico+-+PR,+87950-000">Ver no mapa →</a>
+            </article>
+        </div>
+    </section>
+
+    <!-- ============ PROGRAMAÇÃO ============ -->
+    <section class="programacao" id="programacao">
+        <div class="section-head">
+            <span class="section-label">Programação</span>
+            <h2>Cronograma da Festa</h2>
+        </div>
+
+        <ol class="timeline">
+            <li><span class="time">16h30</span><span class="event">Início da cerimônia</span></li>
+            <li><span class="time">18h</span><span class="event">Fim da cerimônia</span></li>
+            <li><span class="time">19h</span><span class="event">Abertura do salão de festas</span></li>
+            <li><span class="time">20h30</span><span class="event">Chegada dos noivos</span></li>
+            <li><span class="time">21h30</span><span class="event">Início da janta</span></li>
+            <li><span class="time">22h</span><span class="event">Começo do fim (fim = quando o dia amanhecer)</span></li>
+        </ol>
+    </section>
+
+    <!-- ============ HUMOR ============ -->
+    <section class="humor" id="humor">
+        <div class="section-head">
+            <span class="section-label">Coluna de humor</span>
+            <h2>O Canto do Riso</h2>
+        </div>
+
+        <div class="humor-grid">
+            <article class="joke-main">
+                <h3 class="col-title">Piada do dia</h3>
+                <p class="joke" id="joke-text">Carregando a piada…</p>
+                <button class="btn-solid" id="joke-btn" type="button">Outra piada, por favor</button>
+            </article>
+
+            <aside class="humor-side">
+                <div class="box">
+                    <h3 class="col-title">Previsão do tempo</h3>
+                    <p><b>10/04/2027:</b> 100% de chance de emoção, com pancadas de lágrimas durante a cerimônia e rajadas de palmas na saída dos noivos.</p>
+                </div>
+                <div class="box">
+                    <h3 class="col-title">Aviso à população</h3>
+                    <p>A pista de dança abre às 22h. O jornal não se responsabiliza por joelhos, coluna ou reputações. APROVEITE!</p>
+                </div>
+            </aside>
+        </div>
+    </section>
+
+    <!-- ============ CLASSIFICADOS ============ -->
+    <section class="classificados" id="classificados">
+        <div class="section-head">
+            <span class="section-label">Classificados</span>
+            <h2>Lista de Presentes</h2>
+        </div>
+
+        <div class="gifts" id="gift-grid"></div>
+
+    </section>
+
+    <!-- ============ COLUNA DO LEITOR / RSVP ============ -->
+    <section class="leitor" id="leitor">
+        <div class="section-head">
+            <span class="section-label">Coluna do leitor</span>
+            <h2>Confirme sua Presença</h2>
+        </div>
+
+        <p class="center lead">A sua presença tornará o nosso dia ainda mais especial. Clique no botão abaixo para confirmar.</p>
+        <p class="center small note">Confirme o nome como recebeu no convite.</p>
+
+        <p class="center">
+            <a class="btn-solid" href="https://assessoriavip.com.br/rsvpUnico/74893f20c95911f19b77ad51f2c30796" target="_blank" rel="noopener">Confirmar presença</a>
+        </p>
+    </section>
+
+</main>
+
+<!-- ============ RODAPÉ ============ -->
+<footer class="footer">
+    <div class="rule-thick"></div>
+    <div class="footer-row">
+        <span>Milena &amp; João Henrique</span>
+        <img src="logo.png" alt="Emblema MJ" class="emblem small" onerror="this.outerHTML='<span class=&quot;heart&quot;>♥</span>'">
+        <span>10/04/2027</span>
+    </div>
+    
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
