@@ -64,7 +64,7 @@ document.getElementById('joke-btn').addEventListener('click', sortearPiada);
 /* ---------- Lista de presentes ---------- */
 // Para adicionar ou remover um presente, mexa só nesta lista.
 const presentes = [
-    { nome: 'Uma luminária para iluminar nossa história.',    foto: 'C:/Users/milen/OneDrive/Documentos/Casamento/01_Luminaria.png', link: 'https://LINK-DO-PRESENTE' },
+    { nome: 'Uma luminária para iluminar nossa história.',    foto: '01_Luminaria.png', link: 'https://LINK-DO-PRESENTE' },
     { nome: 'Taco de beisebol para a noiva impor respeito.',   foto: 'C:/Users/milen/OneDrive/Documentos/Casamento/03_Taco_Dialogo.png',    link: 'https://LINK-DO-PRESENTE' },
     { nome: 'Vale camisa nova do Palmeiras sem precisar pedir autorização.',         foto: 'C:/Users/milen/OneDrive/Documentos/Casamento/09_Vale_Camisa_Palmeiras.png',   link: 'https://LINK-DO-PRESENTE' },
     { nome: 'Jogo de panelas para temperar nossa vida a dois.',         foto: 'C:/Users/milen/OneDrive/Documentos/Casamento/16_Jogo_Panelas.png',   link: 'https://LINK-DO-PRESENTE' },
